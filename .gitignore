@@ -1,0 +1,28 @@
+# Engine output (default location for local runs)
+output/
+out/
+*.local.csv
+*.local.xlsx
+
+# Per-customer overrides operators may keep locally
+tools/peak-capacity/subs.txt
+tools/peak-capacity/smoke-subs.txt
+tools/peak-capacity/critical-apps.txt
+tools/peak-capacity/manifest.local.json
+
+# Office lock files / staging
+~$*
+*.xlsx.staging
+
+# PowerShell / Python
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

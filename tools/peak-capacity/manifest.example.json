@@ -1,0 +1,23 @@
+{
+    "$schema": "./manifest.schema.json",
+    "customer": "contoso",
+    "customerDisplayName": "Contoso Retail",
+    "expectedTenantId": "",
+    "expectedTenantDomainHint": "contoso.onmicrosoft.com",
+    "peakWindow": {
+        "label": "Peak (Black Friday + Christmas)",
+        "start": "2025-11-01",
+        "end":   "2025-12-31"
+    },
+    "defaultUpliftPercent": 20,
+    "outputFileNameTemplate": "PeakCapacity-{Customer}-{Year}.xlsx",
+    "subsFile": "subs.txt",
+    "criticalAppsFile": "critical-apps.txt",
+    "skuLookupFile": "sku-vcpu-lookup.json",
+    "notes": [
+        "expectedTenantId is intentionally empty in source control. The script enforces that the active az login tenant matches this value before any data calls. Operators MUST pass -ExpectedTenantId at the command line (or fill it in here locally) before a production run; the script will abort otherwise (this is the tenant safety guard).",
+        "peakWindow targets the *previous* peak window by default (so the historical resolver has data to look at). Update to the next forward window if you're using this purely for inventory snapshotting.",
+        "outputFileNameTemplate supports {Customer} and {Year} placeholders. {Year} resolves to the current UTC year at runtime; {Customer} resolves to the `customer` field above.",
+        "This manifest schema is forward-compatible with a multi-customer layout: copy to customers/<name>/manifest.json and the script will pick it up via -ManifestPath."
+    ]
+}

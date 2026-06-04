@@ -1,0 +1,16 @@
+# Critical App Service Plan name patterns.
+#
+# One pattern per line. Lines starting with '#' or blank are ignored.
+# Each pattern is matched as a case-insensitive substring against the
+# App Service Plan name. Matching plans land on the workbook's
+# "Critical apps" sheet so the capacity team can review them first.
+#
+# Replace the examples below with the App Service Plan name fragments
+# that represent your customer-facing / revenue-critical paths.
+
+prod-checkout
+prod-search
+prod-payments
+prod-supergraph
+fdlogs-plan
+act-log-forwarder

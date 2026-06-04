@@ -1,0 +1,17 @@
+# Peak Planning - in-scope subscriptions
+#
+# One subscription GUID per line. Lines starting with '#' are ignored.
+# Inline comments after the GUID (separated by whitespace) are ignored too,
+# so you can keep human-readable names next to each id for review.
+#
+# The script enforces that EVERY subscription listed here belongs to
+# `manifest.expectedTenantId` before any data call is made. A subscription
+# from another tenant aborts the run (mixed-tenant safety).
+#
+# Replace the examples below with your own production subscriptions.
+
+00000000-0000-0000-0000-000000000001    # Example - Production - Shared Services
+00000000-0000-0000-0000-000000000002    # Example - Production - Retail
+00000000-0000-0000-0000-000000000003    # Example - Production - International
+00000000-0000-0000-0000-000000000004    # Example - Production - Data
+00000000-0000-0000-0000-000000000005    # Example - Production - DotCom

@@ -1,0 +1,4 @@
+# Smoke test - single subscription for quick end-to-end validation.
+# Pick a non-production or limited-scope subscription so a misconfigured
+# run can't disturb anything.
+00000000-0000-0000-0000-000000000099    # Example - Sandbox
